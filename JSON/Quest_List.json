@@ -1010,11 +1010,6 @@
         "0": [
           "Spin 5 PokéStops"
         ]
-      },
-      "303": {
-        "0": [
-          "Hatch 2 Eggs"
-        ]
       }
     },
     "12": {
@@ -1096,8 +1091,8 @@
       "updated_at": "2026-11-30T12:59:29Z"
     },
     "https://sgpokemap.com": {
-      "state": "available",
-      "updated_at": "2026-11-29T20:30:54Z"
+      "state": "empty",
+      "updated_at": "2026-11-30T15:59:31Z"
     },
     "https://londonpogomap.com": {
       "state": "empty",
