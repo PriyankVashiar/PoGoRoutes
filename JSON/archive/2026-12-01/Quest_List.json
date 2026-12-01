@@ -998,55 +998,15 @@
           "Catch a Dragon-type Pokémon"
         ]
       },
+      "90": {
+        "0": [
+          "Catch 10 Water-type Pokémon",
+          "Win a raid"
+        ]
+      },
       "72": {
         "0": [
           "Catch 10 Water-type Pokémon"
-        ]
-      },
-      "91": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "90": {
-        "0": [
-          "Win a raid",
-          "Catch 10 Water-type Pokémon"
-        ]
-      },
-      "506": {
-        "0": [
-          "Catch 10 Normal-type Pokémon"
-        ]
-      },
-      "96": {
-        "0": [
-          "Explore 2 km"
-        ]
-      },
-      "286": {
-        "0": [
-          "Catch 20 Grass- or Water-type Pokémon"
-        ]
-      },
-      "121": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "677": {
-        "0": [
-          "Hatch an Egg"
-        ]
-      },
-      "272": {
-        "0": [
-          "Catch 20 Grass- or Water-type Pokémon"
-        ]
-      },
-      "339": {
-        "0": [
-          "Explore 2 km"
         ]
       },
       "120": {
@@ -1059,19 +1019,14 @@
           "Catch 20 Grass- or Water-type Pokémon"
         ]
       },
-      "168": {
+      "527": {
         "0": [
-          "Hatch an Egg"
+          "Catch 10 Flying-type Pokémon"
         ]
       },
-      "78": {
+      "272": {
         "0": [
-          "Evolve a Pokémon"
-        ]
-      },
-      "100": {
-        "0": [
-          "Explore 2 km"
+          "Catch 20 Grass- or Water-type Pokémon"
         ]
       },
       "82": {
@@ -1079,7 +1034,57 @@
           "Win a raid"
         ]
       },
-      "410": {
+      "121": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "166": {
+        "0": [
+          "Hatch an Egg"
+        ]
+      },
+      "286": {
+        "0": [
+          "Catch 20 Grass- or Water-type Pokémon"
+        ]
+      },
+      "592": {
+        "0": [
+          "Defeat a Team GO Rocket Grunt"
+        ]
+      },
+      "572": {
+        "0": [
+          "Catch 10 Normal-type Pokémon"
+        ]
+      },
+      "91": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "677": {
+        "0": [
+          "Hatch an Egg"
+        ]
+      },
+      "523": {
+        "0": [
+          "Evolve a Pokémon"
+        ]
+      },
+      "220": {
+        "0": [
+          "Catch 10 Ice-type Pokémon"
+        ]
+      },
+      "16": {
+        "0": [
+          "Catch 10 Flying-type Pokémon"
+        ]
+      },
+      "408": {
         "0": [
           "Hatch an Egg"
         ]
@@ -1089,24 +1094,9 @@
           "Catch 10 Ice-type Pokémon"
         ]
       },
-      "592": {
+      "161": {
         "0": [
-          "Defeat a Team GO Rocket Grunt"
-        ]
-      },
-      "108": {
-        "0": [
-          "Explore 2 km"
-        ]
-      },
-      "734": {
-        "0": [
-          "Make 10 Nice Throws"
-        ]
-      },
-      "177": {
-        "0": [
-          "Explore 2 km"
+          "Catch 10 Normal-type Pokémon"
         ]
       },
       "193": {
@@ -1114,52 +1104,7 @@
           "Catch 10 Flying-type Pokémon"
         ]
       },
-      "161": {
-        "0": [
-          "Catch 10 Normal-type Pokémon"
-        ]
-      },
-      "220": {
-        "0": [
-          "Catch 10 Ice-type Pokémon"
-        ]
-      },
-      "831": {
-        "0": [
-          "Catch 10 Normal-type Pokémon"
-        ]
-      },
-      "572": {
-        "0": [
-          "Catch 10 Normal-type Pokémon"
-        ]
-      },
-      "21": {
-        "0": [
-          "Make 10 Nice Throws"
-        ]
-      },
-      "408": {
-        "0": [
-          "Hatch an Egg"
-        ]
-      },
-      "234": {
-        "0": [
-          "Catch 10 Normal-type Pokémon"
-        ]
-      },
-      "224": {
-        "0": [
-          "Evolve a Pokémon"
-        ]
-      },
-      "523": {
-        "0": [
-          "Evolve a Pokémon"
-        ]
-      },
-      "527": {
+      "519": {
         "0": [
           "Catch 10 Flying-type Pokémon"
         ]
@@ -1169,39 +1114,39 @@
           "Win a raid"
         ]
       },
-      "519": {
-        "0": [
-          "Catch 10 Flying-type Pokémon"
-        ]
-      },
-      "332": {
-        "0": [
-          "Evolve a Pokémon"
-        ]
-      },
-      "835": {
-        "0": [
-          "Spin 5 PokéStops"
-        ]
-      },
-      "166": {
+      "168": {
         "0": [
           "Hatch an Egg"
         ]
       },
-      "16": {
+      "100": {
         "0": [
-          "Catch 10 Flying-type Pokémon"
+          "Explore 2 km"
         ]
       },
-      "276": {
+      "96": {
+        "0": [
+          "Explore 2 km"
+        ]
+      },
+      "661": {
         "0": [
           "Make 10 Nice Throws"
         ]
       },
-      "731": {
+      "234": {
         "0": [
-          "Catch 10 Flying-type Pokémon"
+          "Catch 10 Normal-type Pokémon"
+        ]
+      },
+      "506": {
+        "0": [
+          "Catch 10 Normal-type Pokémon"
+        ]
+      },
+      "831": {
+        "0": [
+          "Catch 10 Normal-type Pokémon"
         ]
       },
       "520": {
@@ -1209,9 +1154,64 @@
           "Win a raid"
         ]
       },
-      "661": {
+      "410": {
+        "0": [
+          "Hatch an Egg"
+        ]
+      },
+      "339": {
+        "0": [
+          "Explore 2 km"
+        ]
+      },
+      "734": {
         "0": [
           "Make 10 Nice Throws"
+        ]
+      },
+      "835": {
+        "0": [
+          "Spin 5 PokéStops"
+        ]
+      },
+      "731": {
+        "0": [
+          "Catch 10 Flying-type Pokémon"
+        ]
+      },
+      "78": {
+        "0": [
+          "Evolve a Pokémon"
+        ]
+      },
+      "108": {
+        "0": [
+          "Explore 2 km"
+        ]
+      },
+      "224": {
+        "0": [
+          "Evolve a Pokémon"
+        ]
+      },
+      "276": {
+        "0": [
+          "Make 10 Nice Throws"
+        ]
+      },
+      "177": {
+        "0": [
+          "Explore 2 km"
+        ]
+      },
+      "21": {
+        "0": [
+          "Make 10 Nice Throws"
+        ]
+      },
+      "332": {
+        "0": [
+          "Evolve a Pokémon"
         ]
       }
     },
@@ -1283,8 +1283,8 @@
       "updated_at": "2026-12-01T16:31:01Z"
     },
     "https://sgpokemap.com": {
-      "state": "empty",
-      "updated_at": "2026-12-01T15:59:34Z"
+      "state": "available",
+      "updated_at": "2026-12-01T20:31:00Z"
     },
     "https://londonpogomap.com": {
       "state": "empty",
