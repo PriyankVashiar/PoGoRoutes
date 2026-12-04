@@ -1013,17 +1013,17 @@
           "Catch a Dragon-type Pokémon"
         ]
       },
-      "761": {
-        "0": [
-          "Catch 10 Grass-type Pokémon"
-        ]
-      },
       "285": {
         "0": [
           "Catch 10 Grass-type Pokémon"
         ]
       },
       "114": {
+        "0": [
+          "Catch 10 Grass-type Pokémon"
+        ]
+      },
+      "761": {
         "0": [
           "Catch 10 Grass-type Pokémon"
         ]
@@ -1097,8 +1097,8 @@
       "updated_at": "2026-12-04T16:30:57Z"
     },
     "https://sgpokemap.com": {
-      "state": "empty",
-      "updated_at": "2026-12-04T15:59:27Z"
+      "state": "available",
+      "updated_at": "2026-12-04T20:30:47Z"
     },
     "https://londonpogomap.com": {
       "state": "available",
