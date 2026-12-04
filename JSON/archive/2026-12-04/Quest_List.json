@@ -1012,6 +1012,21 @@
         "0": [
           "Catch a Dragon-type Pokémon"
         ]
+      },
+      "761": {
+        "0": [
+          "Catch 10 Grass-type Pokémon"
+        ]
+      },
+      "285": {
+        "0": [
+          "Catch 10 Grass-type Pokémon"
+        ]
+      },
+      "114": {
+        "0": [
+          "Catch 10 Grass-type Pokémon"
+        ]
       }
     },
     "12": {
@@ -1079,11 +1094,11 @@
   "city_status": {
     "https://sydneypogomap.com": {
       "state": "available",
-      "updated_at": "2026-12-03T16:31:46Z"
+      "updated_at": "2026-12-04T16:30:57Z"
     },
     "https://sgpokemap.com": {
-      "state": "available",
-      "updated_at": "2026-12-03T20:30:51Z"
+      "state": "empty",
+      "updated_at": "2026-12-04T15:59:27Z"
     },
     "https://londonpogomap.com": {
       "state": "available",
