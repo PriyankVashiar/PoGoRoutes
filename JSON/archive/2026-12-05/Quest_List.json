@@ -1094,11 +1094,11 @@
   "city_status": {
     "https://sydneypogomap.com": {
       "state": "available",
-      "updated_at": "2026-12-04T16:30:57Z"
+      "updated_at": "2026-12-05T16:30:59Z"
     },
     "https://sgpokemap.com": {
-      "state": "available",
-      "updated_at": "2026-12-04T20:30:47Z"
+      "state": "empty",
+      "updated_at": "2026-12-05T15:59:29Z"
     },
     "https://londonpogomap.com": {
       "state": "empty",

@@ -1093,8 +1093,8 @@
   },
   "city_status": {
     "https://sydneypogomap.com": {
-      "state": "empty",
-      "updated_at": "2026-12-05T12:59:22Z"
+      "state": "available",
+      "updated_at": "2026-12-05T16:30:59Z"
     },
     "https://sgpokemap.com": {
       "state": "empty",
