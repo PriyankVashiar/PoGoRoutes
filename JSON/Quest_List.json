@@ -123,8 +123,7 @@
       "706": {
         "2": [
           "Catch a Dragon-type Pokémon",
-          "Catch a Ditto",
-          "Make 3 Great Curveball Throws in a row"
+          "Catch a Ditto"
         ],
         "1": [
           "Earn 10000 XP"
@@ -1022,11 +1021,6 @@
         "0": [
           "Catch a Dragon-type Pokémon"
         ]
-      },
-      "371": {
-        "0": [
-          "Catch a Dragon-type Pokémon"
-        ]
       }
     },
     "12": {
@@ -1097,8 +1091,8 @@
       "updated_at": "2026-12-06T12:59:31Z"
     },
     "https://sgpokemap.com": {
-      "state": "available",
-      "updated_at": "2026-12-05T20:30:46Z"
+      "state": "empty",
+      "updated_at": "2026-12-06T15:59:27Z"
     },
     "https://londonpogomap.com": {
       "state": "empty",
