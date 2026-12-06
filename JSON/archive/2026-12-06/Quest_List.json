@@ -2,94 +2,115 @@
   "categories": {
     "2": {
       "1301": {
-        "3": [
-          "Power up Pokémon 15 times",
-          "Catch a Dragon-type Pokémon",
-          "Catch a Ditto",
-          "Make 3 Great Curveball Throws in a row"
-        ],
         "1": [
-          "Hatch 2 Eggs",
-          "Win a raid",
           "Catch 25 Pokémon",
+          "Hatch 2 Eggs",
           "Make 3 Great Throws in a row",
-          "Send 3 Gifts to friends",
+          "Win a raid",
           "Make 3 Great Curveball Throws",
-          "Catch 8 Pokémon"
+          "Catch 8 Pokémon",
+          "Send 3 Gifts to friends"
+        ],
+        "3": [
+          "Catch a Ditto",
+          "Power up Pokémon 15 times",
+          "Make 3 Great Curveball Throws in a row",
+          "Catch a Dragon-type Pokémon"
         ]
       },
-      "3": {
+      "705": {
+        "1": [
+          "Make 3 Great Throws",
+          "Make 2 Nice Curveball Throws in a row",
+          "Catch 5 Pokémon with Weather Boost",
+          "Catch 10 Pokémon",
+          "Make 5 Nice Throws"
+        ],
         "2": [
+          "Catch 10 Grass-type Pokémon",
+          "Make an Excellent Throw",
+          "Make 5 Curveball Throws in a row",
+          "Spin 3 PokéStops or Gyms",
           "Make 3 Nice Throws in a row",
-          "Make an Excellent Throw"
+          "Catch 10 Normal-type Pokémon",
+          "Use 5 Berries to help catch Pokémon",
+          "Catch 10 Fire-type Pokémon",
+          "Catch 10 Water-type Pokémon",
+          "Catch 10 Pokémon with Weather Boost"
+        ],
+        "3": [
+          "Make 3 Great Curveball Throws",
+          "Make 3 Great Throws in a row"
+        ]
+      },
+      "1": {
+        "5": [
+          "Catch 10 Pokémon",
+          "Make 3 Great Throws",
+          "Catch 5 Pokémon with Weather Boost",
+          "Make 2 Nice Curveball Throws in a row",
+          "Make 5 Nice Throws"
         ],
         "10": [
-          "Make 3 Great Curveball Throws in a row",
-          "Catch a Dragon-type Pokémon",
-          "Catch a Ditto"
-        ],
-        "5": [
           "Make 3 Great Throws in a row",
           "Make 3 Great Curveball Throws"
         ]
       },
       "701": {
-        "3": [
-          "Make 2 Nice Curveball Throws in a row",
-          "Make 5 Nice Throws",
-          "Catch 10 Pokémon",
-          "Make 3 Great Throws",
-          "Catch 5 Pokémon with Weather Boost"
-        ],
         "6": [
+          "Catch 10 Fire-type Pokémon",
           "Catch 10 Pokémon with Weather Boost",
-          "Spin 3 PokéStops or Gyms",
           "Catch 10 Normal-type Pokémon",
-          "Use 5 Berries to help catch Pokémon",
-          "Make 5 Curveball Throws in a row",
           "Catch 10 Water-type Pokémon",
+          "Spin 3 PokéStops or Gyms",
+          "Use 5 Berries to help catch Pokémon",
           "Catch 10 Grass-type Pokémon",
-          "Catch 10 Fire-type Pokémon"
+          "Make 5 Curveball Throws in a row"
+        ],
+        "3": [
+          "Make 3 Great Throws",
+          "Make 2 Nice Curveball Throws in a row",
+          "Catch 5 Pokémon with Weather Boost",
+          "Make 5 Nice Throws",
+          "Catch 10 Pokémon"
         ],
         "9": [
           "Make 3 Great Throws in a row",
           "Make 3 Great Curveball Throws"
         ]
       },
-      "1": {
-        "5": [
-          "Make 2 Nice Curveball Throws in a row",
-          "Make 5 Nice Throws",
-          "Catch 10 Pokémon",
-          "Catch 5 Pokémon with Weather Boost",
-          "Make 3 Great Throws"
-        ],
-        "10": [
-          "Make 3 Great Curveball Throws",
-          "Make 3 Great Throws in a row"
+      "709": {
+        "1": [
+          "Hatch 5 Eggs",
+          "Catch 50 Pokémon",
+          "Win 3 raids"
         ]
       },
-      "705": {
-        "1": [
-          "Make 2 Nice Curveball Throws in a row",
-          "Catch 10 Pokémon",
-          "Catch 5 Pokémon with Weather Boost",
-          "Make 5 Nice Throws",
-          "Make 3 Great Throws"
-        ],
-        "2": [
-          "Make 3 Nice Throws in a row",
-          "Catch 10 Pokémon with Weather Boost",
+      "2": {
+        "5": [
           "Make 5 Curveball Throws in a row",
-          "Use 5 Berries to help catch Pokémon",
-          "Catch 10 Grass-type Pokémon",
           "Spin 3 PokéStops or Gyms",
-          "Catch 10 Water-type Pokémon",
           "Catch 10 Normal-type Pokémon",
-          "Catch 10 Fire-type Pokémon",
-          "Make an Excellent Throw"
+          "Make an Excellent Throw",
+          "Catch 10 Grass-type Pokémon",
+          "Make 3 Nice Throws in a row",
+          "Use 5 Berries to help catch Pokémon",
+          "Catch 10 Pokémon with Weather Boost",
+          "Catch 10 Water-type Pokémon",
+          "Catch 10 Fire-type Pokémon"
+        ]
+      },
+      "3": {
+        "2": [
+          "Make an Excellent Throw",
+          "Make 3 Nice Throws in a row"
         ],
-        "3": [
+        "10": [
+          "Catch a Dragon-type Pokémon",
+          "Catch a Ditto",
+          "Make 3 Great Curveball Throws in a row"
+        ],
+        "5": [
           "Make 3 Great Curveball Throws",
           "Make 3 Great Throws in a row"
         ]
@@ -99,59 +120,19 @@
           "Earn 10000 Stardust"
         ]
       },
-      "2": {
-        "5": [
-          "Make an Excellent Throw",
-          "Make 5 Curveball Throws in a row",
-          "Make 3 Nice Throws in a row",
-          "Catch 10 Grass-type Pokémon",
-          "Catch 10 Pokémon with Weather Boost",
-          "Spin 3 PokéStops or Gyms",
-          "Use 5 Berries to help catch Pokémon",
-          "Catch 10 Fire-type Pokémon",
-          "Catch 10 Normal-type Pokémon",
-          "Catch 10 Water-type Pokémon"
-        ]
-      },
-      "709": {
-        "1": [
-          "Catch 50 Pokémon",
-          "Hatch 5 Eggs",
-          "Win 3 raids"
-        ]
-      },
       "706": {
+        "2": [
+          "Catch a Dragon-type Pokémon",
+          "Catch a Ditto",
+          "Make 3 Great Curveball Throws in a row"
+        ],
         "1": [
           "Earn 10000 XP"
-        ],
-        "2": [
-          "Make 3 Great Curveball Throws in a row",
-          "Catch a Ditto",
-          "Catch a Dragon-type Pokémon"
         ]
       }
     },
     "3": {
       "0": {
-        "500": [
-          "Make 3 Nice Throws in a row",
-          "Use 5 Berries to help catch Pokémon",
-          "Catch 10 Fire-type Pokémon",
-          "Make an Excellent Throw",
-          "Catch 10 Pokémon with Weather Boost",
-          "Make 5 Curveball Throws in a row",
-          "Catch 10 Normal-type Pokémon",
-          "Spin 3 PokéStops or Gyms",
-          "Catch 10 Water-type Pokémon",
-          "Catch 10 Grass-type Pokémon"
-        ],
-        "200": [
-          "Catch 5 Pokémon with Weather Boost",
-          "Make 5 Nice Throws",
-          "Make 2 Nice Curveball Throws in a row",
-          "Make 3 Great Throws",
-          "Catch 10 Pokémon"
-        ],
         "1000": [
           "Win a Max Battle",
           "Send 3 Gifts to friends",
@@ -159,37 +140,63 @@
           "Make 3 Great Throws in a row",
           "Make 3 Great Curveball Throws"
         ],
+        "200": [
+          "Catch 5 Pokémon with Weather Boost",
+          "Make 3 Great Throws",
+          "Make 2 Nice Curveball Throws in a row",
+          "Catch 10 Pokémon",
+          "Make 5 Nice Throws"
+        ],
+        "500": [
+          "Catch 10 Fire-type Pokémon",
+          "Catch 10 Grass-type Pokémon",
+          "Use 5 Berries to help catch Pokémon",
+          "Make 5 Curveball Throws in a row",
+          "Catch 10 Normal-type Pokémon",
+          "Make an Excellent Throw",
+          "Catch 10 Pokémon with Weather Boost",
+          "Make 3 Nice Throws in a row",
+          "Catch 10 Water-type Pokémon",
+          "Spin 3 PokéStops or Gyms"
+        ],
         "1500": [
-          "Catch a Dragon-type Pokémon",
+          "Make 3 Great Curveball Throws in a row",
           "Catch a Ditto",
-          "Make 3 Great Curveball Throws in a row"
+          "Catch a Dragon-type Pokémon"
         ]
       }
     },
     "7": {
-      "120": {
+      "60": {
+        "0": [
+          "Catch 5 Pokémon with Weather Boost",
+          "Explore 2 km"
+        ]
+      },
+      "1": {
+        "0": [
+          "Power up Pokémon 3 times"
+        ]
+      },
+      "121": {
         "0": [
           "Win a raid"
         ]
       },
-      "831": {
+      "285": {
         "0": [
-          "Catch 10 Normal-type Pokémon"
+          "Catch 10 Grass-type Pokémon"
         ]
       },
-      "431": {
+      "90": {
         "0": [
-          "Earn 2 Candies walking with your buddy"
+          "Win a raid",
+          "Catch 10 Water-type Pokémon"
         ]
       },
-      "444": {
+      "734": {
         "0": [
-          "Win a raid"
-        ]
-      },
-      "286": {
-        "0": [
-          "Catch 20 Grass- or Water-type Pokémon"
+          "Make 10 Nice Throws"
         ]
       },
       "761": {
@@ -197,42 +204,20 @@
           "Catch 10 Grass-type Pokémon"
         ]
       },
-      "90": {
+      "286": {
         "0": [
-          "Catch 10 Water-type Pokémon",
+          "Catch 20 Grass- or Water-type Pokémon"
+        ]
+      },
+      "103": {
+        "0": [
+          "Hatch an Egg",
+          "Win 5 raids"
+        ]
+      },
+      "82": {
+        "0": [
           "Win a raid"
-        ]
-      },
-      "143": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "224": {
-        "0": [
-          "Evolve a Pokémon"
-        ]
-      },
-      "659": {
-        "0": [
-          "Earn 2 Candies walking with your buddy"
-        ]
-      },
-      "374": {
-        "0": [
-          "Make 3 Excellent Throws in a row",
-          "Make 2 Excellent Throws"
-        ]
-      },
-      "524": {
-        "0": [
-          "Catch 5 Pokémon with Weather Boost"
-        ]
-      },
-      "52": {
-        "0": [
-          "Defeat a Team GO Rocket Grunt",
-          "Catch 10 Normal-type Pokémon"
         ]
       },
       "54": {
@@ -241,358 +226,9 @@
           "Catch 7 different species of Pokémon"
         ]
       },
-      "328": {
-        "0": [
-          "Take a snapshot of a wild Pokémon"
-        ]
-      },
-      "507": {
-        "0": [
-          "Explore 2 km"
-        ]
-      },
-      "572": {
-        "0": [
-          "Catch 10 Normal-type Pokémon"
-        ]
-      },
-      "677": {
-        "0": [
-          "Hatch an Egg"
-        ]
-      },
-      "121": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "582": {
-        "0": [
-          "Catch 10 Ice-type Pokémon",
-          "Catch 5 Pokémon with Weather Boost"
-        ]
-      },
-      "80": {
-        "0": [
-          "Catch 20 Grass- or Water-type Pokémon"
-        ]
-      },
-      "272": {
-        "0": [
-          "Catch 20 Grass- or Water-type Pokémon"
-        ]
-      },
-      "759": {
-        "0": [
-          "Make 10 Nice Throws",
-          "Catch 7 Pokémon"
-        ]
-      },
       "114": {
         "0": [
           "Catch 10 Grass-type Pokémon"
-        ]
-      },
-      "161": {
-        "0": [
-          "Catch 10 Normal-type Pokémon"
-        ]
-      },
-      "353": {
-        "0": [
-          "Make 10 Curveball Throws"
-        ]
-      },
-      "72": {
-        "0": [
-          "Catch 10 Water-type Pokémon"
-        ]
-      },
-      "327": {
-        "0": [
-          "Make 5 Great Curveball Throws in a row"
-        ]
-      },
-      "285": {
-        "0": [
-          "Catch 10 Grass-type Pokémon"
-        ]
-      },
-      "216": {
-        "0": [
-          "Catch 10 Normal-type Pokémon",
-          "Catch 7 different species of Pokémon"
-        ]
-      },
-      "126": {
-        "0": [
-          "Make 10 Curveball Throws"
-        ]
-      },
-      "123": {
-        "0": [
-          "Hatch an Egg"
-        ]
-      },
-      "824": {
-        "0": [
-          "Spin 5 PokéStops"
-        ]
-      },
-      "519": {
-        "0": [
-          "Catch 10 Flying-type Pokémon"
-        ]
-      },
-      "177": {
-        "0": [
-          "Explore 2 km"
-        ]
-      },
-      "566": {
-        "0": [
-          "Win a three-star raid or higher"
-        ]
-      },
-      "91": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "134": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "459": {
-        "0": [
-          "Catch 10 Ice-type Pokémon",
-          "Catch 5 Pokémon with Weather Boost"
-        ]
-      },
-      "274": {
-        "0": [
-          "Trade a Pokémon"
-        ]
-      },
-      "742": {
-        "0": [
-          "Catch 7 different species of Pokémon"
-        ]
-      },
-      "363": {
-        "0": [
-          "Catch 10 Ice-type Pokémon"
-        ]
-      },
-      "278": {
-        "0": [
-          "Catch 10 Flying-type Pokémon",
-          "Catch 5 Pokémon with Weather Boost"
-        ]
-      },
-      "84": {
-        "0": [
-          "Catch 10 Flying-type Pokémon",
-          "Spin 3 PokéStops or Gyms"
-        ]
-      },
-      "39": {
-        "0": [
-          "Send 3 Gifts and add a sticker to each",
-          "Earn 2 Candies walking with your buddy"
-        ]
-      },
-      "506": {
-        "0": [
-          "Catch 10 Normal-type Pokémon"
-        ]
-      },
-      "133": {
-        "0": [
-          "Evolve a Pokémon",
-          "Send 3 Gifts and add a sticker to each"
-        ]
-      },
-      "193": {
-        "0": [
-          "Catch 10 Flying-type Pokémon"
-        ]
-      },
-      "326": {
-        "0": [
-          "Evolve a Pokémon"
-        ]
-      },
-      "35": {
-        "0": [
-          "Send 3 Gifts and add a sticker to each"
-        ]
-      },
-      "410": {
-        "0": [
-          "Hatch an Egg"
-        ]
-      },
-      "449": {
-        "0": [
-          "Spin 5 PokéStops",
-          "Catch 5 Pokémon with Weather Boost"
-        ]
-      },
-      "135": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "408": {
-        "0": [
-          "Hatch an Egg"
-        ]
-      },
-      "495": {
-        "0": [
-          "Power up Pokémon 5 times"
-        ]
-      },
-      "605": {
-        "0": [
-          "Make 3 Great Throws"
-        ]
-      },
-      "375": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "290": {
-        "0": [
-          "Hatch an Egg"
-        ]
-      },
-      "667": {
-        "0": [
-          "Earn 2 Candies walking with your buddy"
-        ]
-      },
-      "702": {
-        "0": [
-          "Earn 2 Candies walking with your buddy",
-          "Catch 7 different species of Pokémon"
-        ]
-      },
-      "27": {
-        "0": [
-          "Spin 5 PokéStops"
-        ]
-      },
-      "546": {
-        "0": [
-          "Take a snapshot of a wild Pokémon"
-        ]
-      },
-      "928": {
-        "0": [
-          "Catch 7 different species of Pokémon"
-        ]
-      },
-      "82": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "166": {
-        "0": [
-          "Hatch an Egg"
-        ]
-      },
-      "60": {
-        "0": [
-          "Catch 5 Pokémon with Weather Boost",
-          "Explore 2 km"
-        ]
-      },
-      "168": {
-        "0": [
-          "Hatch an Egg"
-        ]
-      },
-      "564": {
-        "0": [
-          "Win a three-star raid or higher"
-        ]
-      },
-      "4": {
-        "0": [
-          "Power up Pokémon 3 times"
-        ]
-      },
-      "728": {
-        "0": [
-          "Power up Pokémon 7 times"
-        ]
-      },
-      "129": {
-        "0": [
-          "Catch 7 Pokémon",
-          "Make 10 Nice Throws"
-        ]
-      },
-      "185": {
-        "0": [
-          "Make 5 Nice Throws",
-          "Hatch an Egg"
-        ]
-      },
-      "7": {
-        "0": [
-          "Power up Pokémon 3 times"
-        ]
-      },
-      "96": {
-        "0": [
-          "Explore 2 km"
-        ]
-      },
-      "397": {
-        "0": [
-          "Make 10 Curveball Throws"
-        ]
-      },
-      "915": {
-        "0": [
-          "Make 10 Curveball Throws"
-        ]
-      },
-      "527": {
-        "0": [
-          "Catch 10 Flying-type Pokémon"
-        ]
-      },
-      "142": {
-        "0": [
-          "Win 5 raids"
-        ]
-      },
-      "215": {
-        "0": [
-          "Spin 5 PokéStops",
-          "Hatch 2 Eggs"
-        ]
-      },
-      "587": {
-        "0": [
-          "Make 10 Curveball Throws"
-        ]
-      },
-      "592": {
-        "0": [
-          "Defeat a Team GO Rocket Grunt"
-        ]
-      },
-      "1": {
-        "0": [
-          "Power up Pokémon 3 times"
         ]
       },
       "399": {
@@ -601,20 +237,92 @@
           "Spin 5 PokéStops"
         ]
       },
-      "618": {
+      "272": {
         "0": [
-          "Earn 3 Candies walking with your buddy"
+          "Catch 20 Grass- or Water-type Pokémon"
         ]
       },
-      "731": {
+      "120": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "692": {
+        "0": [
+          "Catch 7 different species of Pokémon"
+        ]
+      },
+      "278": {
+        "0": [
+          "Catch 10 Flying-type Pokémon",
+          "Catch 5 Pokémon with Weather Boost"
+        ]
+      },
+      "91": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "80": {
+        "0": [
+          "Catch 20 Grass- or Water-type Pokémon"
+        ]
+      },
+      "572": {
+        "0": [
+          "Catch 10 Normal-type Pokémon"
+        ]
+      },
+      "50": {
+        "0": [
+          "Make 5 Nice Throws"
+        ]
+      },
+      "72": {
+        "0": [
+          "Catch 10 Water-type Pokémon"
+        ]
+      },
+      "133": {
+        "0": [
+          "Evolve a Pokémon",
+          "Send 3 Gifts and add a sticker to each"
+        ]
+      },
+      "234": {
+        "0": [
+          "Catch 10 Normal-type Pokémon"
+        ]
+      },
+      "84": {
+        "0": [
+          "Catch 10 Flying-type Pokémon",
+          "Spin 3 PokéStops or Gyms"
+        ]
+      },
+      "546": {
+        "0": [
+          "Take a snapshot of a wild Pokémon"
+        ]
+      },
+      "343": {
+        "0": [
+          "Make 10 Curveball Throws"
+        ]
+      },
+      "193": {
         "0": [
           "Catch 10 Flying-type Pokémon"
         ]
       },
-      "767": {
+      "224": {
         "0": [
-          "Catch 7 Pokémon",
-          "Make 10 Nice Throws"
+          "Evolve a Pokémon"
+        ]
+      },
+      "327": {
+        "0": [
+          "Make 5 Great Curveball Throws in a row"
         ]
       },
       "100": {
@@ -622,20 +330,167 @@
           "Explore 2 km"
         ]
       },
+      "722": {
+        "0": [
+          "Power up Pokémon 7 times"
+        ]
+      },
+      "134": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "119": {
+        "0": [
+          "Catch 7 different species of Pokémon"
+        ]
+      },
+      "507": {
+        "0": [
+          "Explore 2 km"
+        ]
+      },
+      "408": {
+        "0": [
+          "Hatch an Egg"
+        ]
+      },
+      "510": {
+        "0": [
+          "Catch 7 different species of Pokémon"
+        ]
+      },
+      "361": {
+        "0": [
+          "Spin 5 PokéStops",
+          "Catch 10 Ice-type Pokémon"
+        ]
+      },
+      "363": {
+        "0": [
+          "Catch 10 Ice-type Pokémon"
+        ]
+      },
+      "129": {
+        "0": [
+          "Catch 7 Pokémon",
+          "Make 10 Nice Throws"
+        ]
+      },
+      "135": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "374": {
+        "0": [
+          "Make 2 Excellent Throws",
+          "Make 3 Excellent Throws in a row"
+        ]
+      },
+      "215": {
+        "0": [
+          "Hatch 2 Eggs",
+          "Spin 5 PokéStops"
+        ]
+      },
+      "592": {
+        "0": [
+          "Defeat a Team GO Rocket Grunt"
+        ]
+      },
+      "926": {
+        "0": [
+          "Hatch an Egg"
+        ]
+      },
+      "554": {
+        "0": [
+          "Catch 7 different species of Pokémon"
+        ]
+      },
+      "39": {
+        "0": [
+          "Send 3 Gifts and add a sticker to each",
+          "Earn 2 Candies walking with your buddy"
+        ]
+      },
       "108": {
         "0": [
           "Explore 2 km"
         ]
       },
-      "404": {
+      "228": {
         "0": [
-          "Trade a Pokémon"
+          "Explore 2 km"
         ]
       },
-      "361": {
+      "296": {
+        "0": [
+          "Make 10 Curveball Throws"
+        ]
+      },
+      "702": {
+        "0": [
+          "Earn 2 Candies walking with your buddy",
+          "Catch 7 different species of Pokémon"
+        ]
+      },
+      "220": {
+        "0": [
+          "Catch 10 Ice-type Pokémon"
+        ]
+      },
+      "78": {
+        "0": [
+          "Evolve a Pokémon"
+        ]
+      },
+      "582": {
         "0": [
           "Catch 10 Ice-type Pokémon",
-          "Spin 5 PokéStops"
+          "Catch 5 Pokémon with Weather Boost"
+        ]
+      },
+      "221": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "326": {
+        "0": [
+          "Evolve a Pokémon"
+        ]
+      },
+      "519": {
+        "0": [
+          "Catch 10 Flying-type Pokémon"
+        ]
+      },
+      "520": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "759": {
+        "0": [
+          "Catch 7 Pokémon",
+          "Make 10 Nice Throws"
+        ]
+      },
+      "659": {
+        "0": [
+          "Earn 2 Candies walking with your buddy"
+        ]
+      },
+      "37": {
+        "0": [
+          "Catch 5 Pokémon with Weather Boost"
+        ]
+      },
+      "660": {
+        "0": [
+          "Evolve a Pokémon"
         ]
       },
       "819": {
@@ -643,19 +498,14 @@
           "Spin 5 PokéStops"
         ]
       },
-      "79-g": {
+      "161": {
         "0": [
-          "Spin 5 PokéStops or Gyms"
+          "Catch 10 Normal-type Pokémon"
         ]
       },
       "415": {
         "0": [
           "Hatch an Egg"
-        ]
-      },
-      "220": {
-        "0": [
-          "Catch 10 Ice-type Pokémon"
         ]
       },
       "271": {
@@ -664,80 +514,14 @@
           "Trade a Pokémon"
         ]
       },
-      "554": {
+      "498": {
         "0": [
-          "Catch 7 different species of Pokémon"
+          "Power up Pokémon 5 times"
         ]
       },
-      "332": {
+      "566": {
         "0": [
-          "Evolve a Pokémon"
-        ]
-      },
-      "16": {
-        "0": [
-          "Catch 10 Flying-type Pokémon"
-        ]
-      },
-      "434": {
-        "0": [
-          "Catch 7 different species of Pokémon"
-        ]
-      },
-      "926": {
-        "0": [
-          "Hatch an Egg"
-        ]
-      },
-      "206": {
-        "0": [
-          "Spin 5 PokéStops"
-        ]
-      },
-      "523": {
-        "0": [
-          "Evolve a Pokémon"
-        ]
-      },
-      "345": {
-        "0": [
-          "Make 3 Great Throws in a row"
-        ]
-      },
-      "427": {
-        "0": [
-          "Earn 2 Candies walking with your buddy"
-        ]
-      },
-      "510": {
-        "0": [
-          "Catch 7 different species of Pokémon"
-        ]
-      },
-      "221": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "50": {
-        "0": [
-          "Make 5 Nice Throws"
-        ]
-      },
-      "234": {
-        "0": [
-          "Catch 10 Normal-type Pokémon"
-        ]
-      },
-      "103": {
-        "0": [
-          "Win 5 raids",
-          "Hatch an Egg"
-        ]
-      },
-      "531": {
-        "0": [
-          "Hatch an Egg"
+          "Win a three-star raid or higher"
         ]
       },
       "136": {
@@ -745,86 +529,56 @@
           "Win a raid"
         ]
       },
-      "78": {
+      "427": {
         "0": [
-          "Evolve a Pokémon"
+          "Earn 2 Candies walking with your buddy"
         ]
       },
-      "79": {
+      "176": {
         "0": [
-          "Spin 5 PokéStops or Gyms"
+          "Send 3 Gifts and add a sticker to each"
         ]
       },
-      "686": {
-        "0": [
-          "Defeat a Team GO Rocket Grunt"
-        ]
-      },
-      "58": {
-        "0": [
-          "Spin 5 PokéStops or Gyms",
-          "Explore 2 km"
-        ]
-      },
-      "58-2792": {
-        "0": [
-          "Spin 5 PokéStops or Gyms"
-        ]
-      },
-      "453": {
-        "0": [
-          "Take a snapshot of a wild Pokémon"
-        ]
-      },
-      "661": {
+      "276": {
         "0": [
           "Make 10 Nice Throws"
         ]
       },
-      "329": {
+      "35": {
         "0": [
-          "Win a raid"
+          "Send 3 Gifts and add a sticker to each"
         ]
       },
-      "751": {
+      "123": {
         "0": [
-          "Spin 5 PokéStops"
-        ]
-      },
-      "835": {
-        "0": [
-          "Spin 5 PokéStops"
-        ]
-      },
-      "520": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "228": {
-        "0": [
-          "Explore 2 km"
-        ]
-      },
-      "568": {
-        "0": [
-          "Spin 5 PokéStops",
           "Hatch an Egg"
         ]
       },
-      "501": {
+      "58": {
         "0": [
-          "Power up Pokémon 5 times"
+          "Explore 2 km",
+          "Spin 5 PokéStops or Gyms"
         ]
       },
-      "119": {
+      "332": {
         "0": [
-          "Catch 7 different species of Pokémon"
+          "Evolve a Pokémon"
         ]
       },
-      "580": {
+      "131": {
         "0": [
+          "Win a raid"
+        ]
+      },
+      "449": {
+        "0": [
+          "Catch 5 Pokémon with Weather Boost",
           "Spin 5 PokéStops"
+        ]
+      },
+      "16": {
+        "0": [
+          "Catch 10 Flying-type Pokémon"
         ]
       },
       "917": {
@@ -832,39 +586,77 @@
           "Spin 5 PokéStops"
         ]
       },
-      "660": {
+      "216": {
         "0": [
-          "Evolve a Pokémon"
+          "Catch 7 different species of Pokémon",
+          "Catch 10 Normal-type Pokémon"
         ]
       },
-      "688": {
+      "431": {
+        "0": [
+          "Earn 2 Candies walking with your buddy"
+        ]
+      },
+      "52": {
+        "0": [
+          "Defeat a Team GO Rocket Grunt",
+          "Catch 10 Normal-type Pokémon"
+        ]
+      },
+      "597": {
+        "0": [
+          "Make 10 Curveball Throws"
+        ]
+      },
+      "375": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "564": {
+        "0": [
+          "Win a three-star raid or higher"
+        ]
+      },
+      "527": {
+        "0": [
+          "Catch 10 Flying-type Pokémon"
+        ]
+      },
+      "185": {
+        "0": [
+          "Hatch an Egg",
+          "Make 5 Nice Throws"
+        ]
+      },
+      "320": {
+        "0": [
+          "Make 10 Nice Throws"
+        ]
+      },
+      "686": {
+        "0": [
+          "Defeat a Team GO Rocket Grunt"
+        ]
+      },
+      "339": {
+        "0": [
+          "Explore 2 km"
+        ]
+      },
+      "605": {
         "0": [
           "Make 3 Great Throws"
         ]
       },
-      "722": {
+      "928": {
         "0": [
-          "Power up Pokémon 7 times"
+          "Catch 7 different species of Pokémon"
         ]
       },
-      "263": {
+      "177": {
         "0": [
-          "Spin 5 PokéStops"
-        ]
-      },
-      "498": {
-        "0": [
-          "Power up Pokémon 5 times"
-        ]
-      },
-      "304": {
-        "0": [
-          "Spin 3 PokéStops or Gyms"
-        ]
-      },
-      "371": {
-        "0": [
-          "Catch a Dragon-type Pokémon"
+          "Explore 2 km"
         ]
       },
       "932": {
@@ -872,14 +664,39 @@
           "Spin 5 PokéStops"
         ]
       },
-      "138": {
+      "728": {
         "0": [
-          "Make 3 Great Throws"
+          "Power up Pokémon 7 times"
         ]
       },
-      "597": {
+      "444": {
         "0": [
-          "Make 10 Curveball Throws"
+          "Win a raid"
+        ]
+      },
+      "618": {
+        "0": [
+          "Earn 3 Candies walking with your buddy"
+        ]
+      },
+      "824": {
+        "0": [
+          "Spin 5 PokéStops"
+        ]
+      },
+      "506": {
+        "0": [
+          "Catch 10 Normal-type Pokémon"
+        ]
+      },
+      "731": {
+        "0": [
+          "Catch 10 Flying-type Pokémon"
+        ]
+      },
+      "677": {
+        "0": [
+          "Hatch an Egg"
         ]
       },
       "333": {
@@ -888,19 +705,172 @@
           "Make 10 Nice Throws"
         ]
       },
-      "131": {
+      "661": {
+        "0": [
+          "Make 10 Nice Throws"
+        ]
+      },
+      "531": {
+        "0": [
+          "Hatch an Egg"
+        ]
+      },
+      "767": {
+        "0": [
+          "Catch 7 Pokémon",
+          "Make 10 Nice Throws"
+        ]
+      },
+      "143": {
         "0": [
           "Win a raid"
         ]
       },
-      "349": {
+      "329": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "915": {
+        "0": [
+          "Make 10 Curveball Throws"
+        ]
+      },
+      "263": {
+        "0": [
+          "Spin 5 PokéStops"
+        ]
+      },
+      "166": {
+        "0": [
+          "Hatch an Egg"
+        ]
+      },
+      "580": {
+        "0": [
+          "Spin 5 PokéStops"
+        ]
+      },
+      "459": {
+        "0": [
+          "Catch 10 Ice-type Pokémon",
+          "Catch 5 Pokémon with Weather Boost"
+        ]
+      },
+      "835": {
+        "0": [
+          "Spin 5 PokéStops"
+        ]
+      },
+      "742": {
+        "0": [
+          "Catch 7 different species of Pokémon"
+        ]
+      },
+      "410": {
+        "0": [
+          "Hatch an Egg"
+        ]
+      },
+      "353": {
+        "0": [
+          "Make 10 Curveball Throws"
+        ]
+      },
+      "725": {
+        "0": [
+          "Power up Pokémon 7 times"
+        ]
+      },
+      "345": {
+        "0": [
+          "Make 3 Great Throws in a row"
+        ]
+      },
+      "495": {
+        "0": [
+          "Power up Pokémon 5 times"
+        ]
+      },
+      "524": {
+        "0": [
+          "Catch 5 Pokémon with Weather Boost"
+        ]
+      },
+      "168": {
+        "0": [
+          "Hatch an Egg"
+        ]
+      },
+      "328": {
+        "0": [
+          "Take a snapshot of a wild Pokémon"
+        ]
+      },
+      "96": {
+        "0": [
+          "Explore 2 km"
+        ]
+      },
+      "79-g": {
+        "0": [
+          "Spin 5 PokéStops or Gyms"
+        ]
+      },
+      "290": {
+        "0": [
+          "Hatch an Egg"
+        ]
+      },
+      "587": {
+        "0": [
+          "Make 10 Curveball Throws"
+        ]
+      },
+      "27": {
+        "0": [
+          "Spin 5 PokéStops"
+        ]
+      },
+      "303": {
         "0": [
           "Hatch 2 Eggs"
         ]
       },
-      "734": {
+      "138": {
         "0": [
-          "Make 10 Nice Throws"
+          "Make 3 Great Throws"
+        ]
+      },
+      "404": {
+        "0": [
+          "Trade a Pokémon"
+        ]
+      },
+      "453": {
+        "0": [
+          "Take a snapshot of a wild Pokémon"
+        ]
+      },
+      "831": {
+        "0": [
+          "Catch 10 Normal-type Pokémon"
+        ]
+      },
+      "568": {
+        "0": [
+          "Spin 5 PokéStops",
+          "Hatch an Egg"
+        ]
+      },
+      "7": {
+        "0": [
+          "Power up Pokémon 3 times"
+        ]
+      },
+      "223": {
+        "0": [
+          "Spin 3 PokéStops or Gyms"
         ]
       },
       "603": {
@@ -908,7 +878,87 @@
           "Trade a Pokémon"
         ]
       },
-      "692": {
+      "140": {
+        "0": [
+          "Make 3 Great Throws"
+        ]
+      },
+      "142": {
+        "0": [
+          "Win 5 raids"
+        ]
+      },
+      "280": {
+        "0": [
+          "Spin 3 PokéStops or Gyms"
+        ]
+      },
+      "688": {
+        "0": [
+          "Make 3 Great Throws"
+        ]
+      },
+      "4": {
+        "0": [
+          "Power up Pokémon 3 times"
+        ]
+      },
+      "751": {
+        "0": [
+          "Spin 5 PokéStops"
+        ]
+      },
+      "397": {
+        "0": [
+          "Make 10 Curveball Throws"
+        ]
+      },
+      "349": {
+        "0": [
+          "Hatch 2 Eggs"
+        ]
+      },
+      "364": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "434": {
+        "0": [
+          "Catch 7 different species of Pokémon"
+        ]
+      },
+      "206": {
+        "0": [
+          "Spin 5 PokéStops"
+        ]
+      },
+      "304": {
+        "0": [
+          "Spin 3 PokéStops or Gyms"
+        ]
+      },
+      "79": {
+        "0": [
+          "Spin 5 PokéStops or Gyms"
+        ]
+      },
+      "246": {
+        "0": [
+          "Make 3 Excellent Throws in a row"
+        ]
+      },
+      "274": {
+        "0": [
+          "Trade a Pokémon"
+        ]
+      },
+      "667": {
+        "0": [
+          "Earn 2 Candies walking with your buddy"
+        ]
+      },
+      "183": {
         "0": [
           "Catch 7 different species of Pokémon"
         ]
@@ -918,44 +968,9 @@
           "Win 5 raids"
         ]
       },
-      "343": {
+      "501": {
         "0": [
-          "Make 10 Curveball Throws"
-        ]
-      },
-      "183": {
-        "0": [
-          "Catch 7 different species of Pokémon"
-        ]
-      },
-      "280": {
-        "0": [
-          "Spin 3 PokéStops or Gyms"
-        ]
-      },
-      "21": {
-        "0": [
-          "Make 10 Nice Throws"
-        ]
-      },
-      "140": {
-        "0": [
-          "Make 3 Great Throws"
-        ]
-      },
-      "320": {
-        "0": [
-          "Make 10 Nice Throws"
-        ]
-      },
-      "37": {
-        "0": [
-          "Catch 5 Pokémon with Weather Boost"
-        ]
-      },
-      "725": {
-        "0": [
-          "Power up Pokémon 7 times"
+          "Power up Pokémon 5 times"
         ]
       },
       "366": {
@@ -963,49 +978,24 @@
           "Make 3 Great Throws"
         ]
       },
-      "147": {
+      "523": {
         "0": [
-          "Catch a Dragon-type Pokémon"
+          "Evolve a Pokémon"
         ]
       },
-      "339": {
-        "0": [
-          "Explore 2 km"
-        ]
-      },
-      "276": {
-        "0": [
-          "Make 10 Nice Throws"
-        ]
-      },
-      "296": {
+      "126": {
         "0": [
           "Make 10 Curveball Throws"
         ]
       },
-      "176": {
+      "347": {
         "0": [
-          "Send 3 Gifts and add a sticker to each"
+          "Make 3 Great Throws in a row"
         ]
       },
-      "443": {
+      "21": {
         "0": [
-          "Make 3 Excellent Throws in a row"
-        ]
-      },
-      "364": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "223": {
-        "0": [
-          "Spin 3 PokéStops or Gyms"
-        ]
-      },
-      "303": {
-        "0": [
-          "Hatch 2 Eggs"
+          "Make 10 Nice Throws"
         ]
       },
       "610": {
@@ -1018,14 +1008,24 @@
           "Make 10 Curveball Throws"
         ]
       },
-      "347": {
+      "58-2792": {
         "0": [
-          "Make 3 Great Throws in a row"
+          "Spin 5 PokéStops or Gyms"
         ]
       },
-      "246": {
+      "443": {
         "0": [
           "Make 3 Excellent Throws in a row"
+        ]
+      },
+      "147": {
+        "0": [
+          "Catch a Dragon-type Pokémon"
+        ]
+      },
+      "371": {
+        "0": [
+          "Catch a Dragon-type Pokémon"
         ]
       }
     },
@@ -1035,24 +1035,14 @@
           "Power up Water-type Pokémon 10 times"
         ]
       },
-      "15": {
+      "310": {
         "10": [
           "Power up Pokémon 5 times"
         ]
       },
       "6": {
         "10": [
-          "Power up Pokémon 5 times",
-          "Catch 10 Fire-type Pokémon"
-        ]
-      },
-      "257": {
-        "10": [
-          "Catch 10 Fire-type Pokémon"
-        ]
-      },
-      "306": {
-        "10": [
+          "Catch 10 Fire-type Pokémon",
           "Power up Pokémon 5 times"
         ]
       },
@@ -1061,32 +1051,42 @@
           "Catch 10 Water-type Pokémon"
         ]
       },
-      "3": {
-        "10": [
-          "Catch 10 Grass-type Pokémon",
-          "Power up Pokémon 5 times"
-        ]
-      },
-      "310": {
-        "10": [
-          "Power up Pokémon 5 times"
-        ]
-      },
       "9": {
         "10": [
           "Power up Pokémon 5 times",
           "Catch 10 Water-type Pokémon"
         ]
       },
-      "254": {
+      "15": {
         "10": [
-          "Catch 10 Grass-type Pokémon"
+          "Power up Pokémon 5 times"
         ]
       },
       "18": {
         "10": [
           "Catch 10 Normal-type Pokémon",
           "Power up Pokémon 5 times"
+        ]
+      },
+      "306": {
+        "10": [
+          "Power up Pokémon 5 times"
+        ]
+      },
+      "3": {
+        "10": [
+          "Power up Pokémon 5 times",
+          "Catch 10 Grass-type Pokémon"
+        ]
+      },
+      "257": {
+        "10": [
+          "Catch 10 Fire-type Pokémon"
+        ]
+      },
+      "254": {
+        "10": [
+          "Catch 10 Grass-type Pokémon"
         ]
       }
     }
@@ -1106,7 +1106,7 @@
     },
     "https://nycpokemap.com": {
       "state": "available",
-      "updated_at": "2026-12-05T06:00:31Z"
+      "updated_at": "2026-12-06T06:00:44Z"
     },
     "https://vanpokemap.com": {
       "state": "available",
