@@ -1022,6 +1022,11 @@
         "0": [
           "Catch a Dragon-type Pokémon"
         ]
+      },
+      "443": {
+        "0": [
+          "Make 3 Excellent Throws in a row"
+        ]
       }
     },
     "12": {
@@ -1088,8 +1093,8 @@
   },
   "city_status": {
     "https://sydneypogomap.com": {
-      "state": "empty",
-      "updated_at": "2026-12-07T12:59:34Z"
+      "state": "available",
+      "updated_at": "2026-12-07T16:30:58Z"
     },
     "https://sgpokemap.com": {
       "state": "empty",
