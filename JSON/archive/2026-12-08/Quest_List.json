@@ -982,30 +982,9 @@
           "Catch 10 Grass-type Pokémon"
         ]
       },
-      "80": {
-        "0": [
-          "Catch 20 Grass- or Water-type Pokémon"
-        ]
-      },
-      "91": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "286": {
-        "0": [
-          "Catch 20 Grass- or Water-type Pokémon"
-        ]
-      },
       "761": {
         "0": [
           "Catch 10 Grass-type Pokémon"
-        ]
-      },
-      "90": {
-        "0": [
-          "Catch 10 Water-type Pokémon",
-          "Win a raid"
         ]
       },
       "285": {
@@ -1018,12 +997,33 @@
           "Win a raid"
         ]
       },
+      "91": {
+        "0": [
+          "Win a raid"
+        ]
+      },
+      "286": {
+        "0": [
+          "Catch 20 Grass- or Water-type Pokémon"
+        ]
+      },
+      "90": {
+        "0": [
+          "Catch 10 Water-type Pokémon",
+          "Win a raid"
+        ]
+      },
+      "272": {
+        "0": [
+          "Catch 20 Grass- or Water-type Pokémon"
+        ]
+      },
       "120": {
         "0": [
           "Win a raid"
         ]
       },
-      "272": {
+      "80": {
         "0": [
           "Catch 20 Grass- or Water-type Pokémon"
         ]
@@ -1110,7 +1110,7 @@
     },
     "https://vanpokemap.com": {
       "state": "available",
-      "updated_at": "2026-12-07T08:00:43Z"
+      "updated_at": "2026-12-08T08:00:43Z"
     }
   }
 }
