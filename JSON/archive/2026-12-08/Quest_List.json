@@ -114,13 +114,13 @@
           "Catch 8 Pokémon",
           "Make 3 Great Curveball Throws"
         ],
-        "2": [
-          "Win a raid",
-          "Power up Pokémon 10 times",
-          "Evolve a Pokémon"
-        ],
         "5": [
           "Evolve 3 Pokémon"
+        ],
+        "2": [
+          "Evolve a Pokémon",
+          "Power up Pokémon 10 times",
+          "Win a raid"
         ]
       },
       "3": {
@@ -1105,8 +1105,8 @@
       "updated_at": "2026-12-08T16:30:55Z"
     },
     "https://sgpokemap.com": {
-      "state": "empty",
-      "updated_at": "2026-12-08T15:59:29Z"
+      "state": "available",
+      "updated_at": "2026-12-08T20:30:50Z"
     },
     "https://londonpogomap.com": {
       "state": "empty",
