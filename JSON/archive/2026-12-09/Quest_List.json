@@ -880,8 +880,7 @@
       },
       "54": {
         "0": [
-          "Catch 7 different species of Pokémon",
-          "Catch 10 Water-type Pokémon"
+          "Catch 7 different species of Pokémon"
         ]
       },
       "345": {
@@ -979,62 +978,6 @@
         "0": [
           "Catch a Dragon-type Pokémon"
         ]
-      },
-      "72": {
-        "0": [
-          "Catch 10 Water-type Pokémon"
-        ]
-      },
-      "114": {
-        "0": [
-          "Catch 10 Grass-type Pokémon"
-        ]
-      },
-      "761": {
-        "0": [
-          "Catch 10 Grass-type Pokémon"
-        ]
-      },
-      "285": {
-        "0": [
-          "Catch 10 Grass-type Pokémon"
-        ]
-      },
-      "121": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "91": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "286": {
-        "0": [
-          "Catch 20 Grass- or Water-type Pokémon"
-        ]
-      },
-      "90": {
-        "0": [
-          "Catch 10 Water-type Pokémon",
-          "Win a raid"
-        ]
-      },
-      "272": {
-        "0": [
-          "Catch 20 Grass- or Water-type Pokémon"
-        ]
-      },
-      "120": {
-        "0": [
-          "Win a raid"
-        ]
-      },
-      "80": {
-        "0": [
-          "Catch 20 Grass- or Water-type Pokémon"
-        ]
       }
     },
     "12": {
@@ -1091,11 +1034,6 @@
         "10": [
           "Power up Pokémon 5 times"
         ]
-      },
-      "80": {
-        "25": [
-          "Power up Water-type Pokémon 10 times"
-        ]
       }
     }
   },
@@ -1118,7 +1056,7 @@
     },
     "https://vanpokemap.com": {
       "state": "available",
-      "updated_at": "2026-12-08T08:00:43Z"
+      "updated_at": "2026-12-09T08:00:43Z"
     }
   }
 }
